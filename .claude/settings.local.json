@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@14 . --typescript --tailwind --eslint --app --src-dir --no-import-alias --use-npm)",
+      "Bash(npx create-next-app@14 clareo-crm --typescript --tailwind --eslint --app --src-dir --no-import-alias --use-npm)",
+      "Bash(cp -r clareo-crm/* clareo-crm/.* .)",
+      "Bash(rm -rf clareo-crm)",
+      "Bash(npm install:*)",
+      "Bash(npx next:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://vajrizabusqecpxqnhp.supabase.co/rest/v1/leads\" -H \"apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZhanJpemFidXNncWVjcHhxbmhwIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3MzU3NTk5NiwiZXhwIjoyMDg5MTUxOTk2fQ.-V322ZymJgu4b9uLQ80N8-MC8OGvqe5oWCo29t_jc6Q\" -H \"Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZhanJpemFidXNncWVjcHhxbmhwIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3MzU3NTk5NiwiZXhwIjoyMDg5MTUxOTk2fQ.-V322ZymJgu4b9uLQ80N8-MC8OGvqe5oWCo29t_jc6Q\")",
+      "Bash(curl -v \"https://vajrizabusqecpxqnhp.supabase.co\")",
+      "WebFetch(domain:clareo.se)"
+    ]
+  }
+}
